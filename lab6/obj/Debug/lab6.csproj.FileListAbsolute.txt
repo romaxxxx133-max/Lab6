@@ -1,0 +1,10 @@
+C:\Users\romax\source\repos\lab6\lab6\obj\Debug\lab6.csproj.AssemblyReference.cache
+C:\Users\romax\source\repos\lab6\lab6\obj\Debug\lab6.Form1.resources
+C:\Users\romax\source\repos\lab6\lab6\obj\Debug\lab6.Properties.Resources.resources
+C:\Users\romax\source\repos\lab6\lab6\obj\Debug\lab6.csproj.GenerateResource.cache
+C:\Users\romax\source\repos\lab6\lab6\obj\Debug\lab6.csproj.CoreCompileInputs.cache
+C:\Users\romax\source\repos\lab6\lab6\bin\Debug\lab6.exe.config
+C:\Users\romax\source\repos\lab6\lab6\bin\Debug\lab6.exe
+C:\Users\romax\source\repos\lab6\lab6\bin\Debug\lab6.pdb
+C:\Users\romax\source\repos\lab6\lab6\obj\Debug\lab6.exe
+C:\Users\romax\source\repos\lab6\lab6\obj\Debug\lab6.pdb
